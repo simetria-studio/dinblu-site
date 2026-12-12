@@ -1,30 +1,121 @@
+<script setup>
+import { ChevronDown, CircleUserRound, Menu, X, ArrowRight, ArrowUpRight } from '@lucide/vue'
+import { solutions, clientUrl } from '~/solutions'
+
+const mobile = ref(false)
+const expanded = ref(false)
+const header = ref()
+const menuButton = ref()
+const solutionsButton = ref()
+const route = useRoute()
+const featured = solutions.filter(s => ['/solucoes/dinblu-web', '/solucoes/dinblu-fit'].includes(s.to))
+const systems = solutions.filter(s => s.to.startsWith('/solucoes/dinblu-'))
+const services = solutions.filter(s => !systems.includes(s))
+
+function close() {
+  mobile.value = expanded.value = false
+}
+function escapeMenu() {
+  if (expanded.value) {
+    expanded.value = false
+    solutionsButton.value.focus()
+  } else if (mobile.value) {
+    mobile.value = false
+    menuButton.value.focus()
+  }
+}
+function outside(event) {
+  if (!event.composedPath().includes(header.value)) close()
+}
+watch(() => route.fullPath, close)
+onMounted(() => document.addEventListener('click', outside))
+onBeforeUnmount(() => document.removeEventListener('click', outside))
+</script>
+
 <template>
-  <header class="site-header">
-    <nav class="container nav-shell">
-      <NuxtLink to="/" class="brand" aria-label="Dinblu — página inicial"><img src="/images/logo.png" alt="Dinblu"></NuxtLink>
-      <div class="desktop-nav">
-        <div class="solutions-menu" @mouseenter="desktopOpen=true" @mouseleave="desktopOpen=false">
-          <button class="nav-link" :aria-expanded="desktopOpen" @click="desktopOpen=!desktopOpen">Soluções <span class="menu-chevron" :class="{ open: desktopOpen }" aria-hidden="true"></span></button>
-          <Transition name="drop"><div v-if="desktopOpen" class="mega-menu">
-            <div class="menu-intro"><small>SOLUÇÕES PARA EMPRESAS</small><h2>Uma Dinblu para cada negócio.</h2><p>Gestão simples, conectada e feita para a sua rotina.</p><NuxtLink to="/solucoes" @click="desktopOpen=false">Ver todas as soluções →</NuxtLink></div>
-            <div class="product-list"><NuxtLink v-for="item in products" :key="item.to" :to="item.to" @click="desktopOpen=false"><i>{{item.icon}}</i><span><b>{{item.name}}</b><small>{{item.description}}</small></span><em>→</em></NuxtLink></div>
-            <div class="service-list"><small>PROJETOS DIGITAIS</small><NuxtLink to="/solucoes/desenvolvimento-sites" @click="desktopOpen=false">Sites profissionais <span>→</span></NuxtLink><NuxtLink to="/solucoes/aplicativos-mobile" @click="desktopOpen=false">Aplicativos mobile <span>→</span></NuxtLink><NuxtLink to="/solucoes/desenvolvimentos" @click="desktopOpen=false">Sistemas sob medida <span>→</span></NuxtLink></div>
-          </div></Transition>
+  <header ref="header" class="wrap bar" @keydown.esc="escapeMenu" @focusout="event => event.relatedTarget && !header.contains(event.relatedTarget) && close()">
+    <NuxtLink to="/" @click="close"><img src="/images/logo.png" width="116" alt="Dinblu"></NuxtLink>
+    <button ref="menuButton" class="toggle" :aria-expanded="mobile" aria-controls="main-nav" aria-label="Menu principal" @click="mobile ? close() : mobile = true">
+      <component :is="mobile ? X : Menu" :size="21"/>
+    </button>
+    <nav id="main-nav" :class="{ mobile }" aria-label="Principal">
+      <NuxtLink class="item" to="/" @click="close">Início</NuxtLink>
+      <button ref="solutionsButton" class="item" :aria-expanded="expanded" aria-controls="solutions-panel" @click="expanded = !expanded">
+        Soluções <ChevronDown :size="15"/>
+      </button>
+      <div v-show="expanded" id="solutions-panel" class="dropdown">
+        <div class="systems">
+          <h2>Sistemas</h2>
+          <NuxtLink v-for="s in systems" :key="s.to" :to="s.to" :style="{ '--accent': s.color }" @click="close">
+            <span><component :is="s.icon" :size="18"/></span>{{ s.name }}
+          </NuxtLink>
         </div>
-        <NuxtLink to="/sobre" class="nav-link">Sobre</NuxtLink><NuxtLink to="/contato" class="nav-link">Contato</NuxtLink>
+        <div class="services">
+          <h2>Desenvolvimento</h2>
+          <NuxtLink v-for="s in services" :key="s.to" :to="s.to" :style="{ '--accent': s.color }" @click="close">
+            <span><component :is="s.icon" :size="18"/></span>{{ s.name }}
+          </NuxtLink>
+        </div>
+        <NuxtLink class="all" to="/solucoes" @click="close">Todas as soluções <ArrowRight :size="16"/></NuxtLink>
       </div>
-      <div class="nav-actions"><a href="https://gestao.dinblu.com.br/user/login/" target="_blank" rel="noopener" class="client-link">Área do cliente ↗</a><NuxtLink to="/contato" class="contact-button">Fale com a Dinblu</NuxtLink><button class="mobile-toggle" :aria-label="mobileOpen?'Fechar menu':'Abrir menu'" :aria-expanded="mobileOpen" @click="mobileOpen=!mobileOpen"><span></span><span></span></button></div>
+      <div class="featured">
+        <NuxtLink v-for="s in featured" :key="s.to" :to="s.to" :style="{ '--accent': s.color }" @click="close">
+          <component :is="s.icon" :size="17" aria-hidden="true"/>{{ s.name }}
+        </NuxtLink>
+      </div>
+      <NuxtLink class="item" to="/sobre" @click="close">Sobre nós</NuxtLink>
+      <a class="login" :href="clientUrl"><CircleUserRound :size="19"/> Área do cliente</a>
     </nav>
-    <Transition name="mobile"><div v-if="mobileOpen" class="mobile-panel"><nav class="container"><button class="mobile-section" @click="mobileSolutions=!mobileSolutions">Soluções <span>{{mobileSolutions?'−':'+'}}</span></button><div v-if="mobileSolutions" class="mobile-products"><NuxtLink v-for="item in products" :key="item.to" :to="item.to"><i>{{item.icon}}</i><span><b>{{item.name}}</b><small>{{item.description}}</small></span></NuxtLink><NuxtLink to="/solucoes" class="all-solutions">Ver todas as soluções →</NuxtLink></div><NuxtLink to="/sobre" class="mobile-main">Sobre</NuxtLink><NuxtLink to="/contato" class="mobile-main">Contato</NuxtLink><a href="https://gestao.dinblu.com.br/user/login/" target="_blank" rel="noopener" class="mobile-client">Acessar área do cliente ↗</a><NuxtLink to="/contato" class="mobile-contact">Fale com a Dinblu</NuxtLink></nav></div></Transition>
+    <NuxtLink class="action" to="/contato" @click="close">Fale conosco <ArrowUpRight :size="17"/></NuxtLink>
   </header>
 </template>
-<script setup>
-const route=useRoute();const desktopOpen=ref(false);const mobileOpen=ref(false);const mobileSolutions=ref(false)
-const products=[{icon:'▦',name:'Dinblu Web',description:'Gestão empresarial',to:'/solucoes/dinblu-web'},{icon:'◒',name:'Dinblu Food',description:'Restaurantes e delivery',to:'/solucoes/dinblu-food'},{icon:'◇',name:'Dinblu Shop',description:'Varejo e e-commerce',to:'/solucoes/dinblu-shop'},{icon:'♧',name:'Dinblu Pet',description:'Pet shops e clínicas',to:'/solucoes/dinblu-pet'},{icon:'✚',name:'Dinblu Clínica',description:'Clínicas e consultórios',to:'/solucoes/dinblu-clinica'},{icon:'⌁',name:'Dinblu Agro',description:'Gestão rural',to:'/solucoes/dinblu-agro'}]
-watch(()=>route.path,()=>{desktopOpen.value=false;mobileOpen.value=false;mobileSolutions.value=false})
-watch(mobileOpen,(open)=>{if(import.meta.client)document.body.style.overflow=open?'hidden':''})
-onUnmounted(()=>{if(import.meta.client)document.body.style.overflow=''})
-</script>
+
 <style scoped>
-.site-header{position:fixed;z-index:50;inset:0 0 auto;background:#fffffff0;border-bottom:1px solid #e7ecf3;backdrop-filter:blur(18px)}.nav-shell{height:84px;display:flex;align-items:center;justify-content:space-between}.brand img{display:block;height:33px;width:auto}.desktop-nav,.nav-actions{display:flex;align-items:center}.desktop-nav{gap:2.1rem}.nav-actions{gap:1.25rem}.nav-link{display:flex;align-items:center;gap:.45rem;padding:.9rem 0;border:0;background:none;color:#3f4d65;font:500 .84rem Poppins,sans-serif;cursor:pointer}.nav-link:hover,.router-link-active.nav-link{color:#0766df}.nav-link:focus{outline:none}.nav-link:focus-visible{border-radius:8px;box-shadow:0 0 0 3px #0766df25}.nav-link .menu-chevron{display:block;width:7px;height:7px;margin-left:2px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);transform-origin:center;transition:transform .2s ease}.nav-link .menu-chevron.open{transform:translateY(2px) rotate(225deg)}.client-link{color:#536077;font-size:.76rem;font-weight:600}.contact-button{padding:.8rem 1.15rem;border-radius:10px;background:#0766df;color:#fff;font-size:.76rem;font-weight:600;box-shadow:0 10px 24px #0766df25}.solutions-menu{position:relative}.mega-menu{position:fixed;top:84px;left:50%;width:min(900px,calc(100vw - 3rem));display:grid;grid-template-columns:230px 1fr 210px;gap:1.25rem;padding:1.2rem;transform:translateX(-50%);border:1px solid #e2e8f0;border-radius:15px;background:#fff;box-shadow:0 22px 55px #17375d1c}.menu-intro{padding:1.15rem;border-radius:12px;background:#f2f7ff}.menu-intro>small,.service-list>small{color:#0766df;font-size:.58rem;font-weight:700;letter-spacing:.12em}.menu-intro h2{margin:.65rem 0;font-size:1.28rem;line-height:1.2;letter-spacing:-.035em}.menu-intro p{color:#6e7a90;font-size:.7rem;line-height:1.55}.menu-intro a{display:inline-block;margin-top:.9rem;color:#0766df;font-size:.72rem;font-weight:700}.product-list{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}.product-list>a{display:grid;grid-template-columns:34px 1fr auto;align-items:center;gap:.65rem;padding:.5rem;border-radius:10px;color:#13213b}.product-list>a:hover{background:#f5f8fc}.product-list i{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#edf5ff;color:#0766df;font-style:normal}.product-list b,.product-list small{display:block}.product-list b{font-size:.75rem}.product-list small{margin-top:.12rem;color:#8a94a6;font-size:.6rem}.product-list em{color:#a7b1c0;font-style:normal}.service-list{padding:.65rem 0}.service-list a{display:flex;justify-content:space-between;padding:.75rem 0;border-bottom:1px solid #edf0f4;color:#344158;font-size:.72rem;font-weight:600}.service-list a span{color:#0766df}.mobile-toggle{display:none;width:42px;height:42px;padding:11px;border:0;border-radius:10px;background:#f1f5fa}.mobile-toggle span{display:block;height:2px;margin:5px 0;background:#15233d}.mobile-panel{height:calc(100vh - 72px);overflow:auto;background:#fff;border-top:1px solid #e7ecf3}.mobile-panel nav{padding-top:1rem;padding-bottom:2rem}.mobile-section,.mobile-main{display:flex;width:100%;justify-content:space-between;padding:1.1rem 0;border:0;border-bottom:1px solid #edf0f4;background:none;color:#15233d;font-size:1rem;font-weight:600;text-align:left}.mobile-products{padding:.7rem 0 1rem}.mobile-products>a:not(.all-solutions){display:flex;align-items:center;gap:.8rem;padding:.7rem}.mobile-products i{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#edf5ff;color:#0766df;font-style:normal}.mobile-products b,.mobile-products small{display:block}.mobile-products b{color:#17243c;font-size:.78rem}.mobile-products small{color:#8994a7;font-size:.65rem}.all-solutions{display:block;padding:.8rem;color:#0766df;font-size:.75rem;font-weight:700}.mobile-client,.mobile-contact{display:block;margin-top:1rem;padding:1rem;text-align:center;border-radius:10px;font-size:.78rem;font-weight:700}.mobile-client{color:#0766df;border:1px solid #dce5f1}.mobile-contact{background:#0766df;color:#fff}.drop-enter-active,.drop-leave-active,.mobile-enter-active,.mobile-leave-active{transition:.2s}.drop-enter-from,.drop-leave-to{opacity:0;transform:translate(-50%,-8px)}.mobile-enter-from,.mobile-leave-to{opacity:0;transform:translateY(-8px)}@media(max-width:900px){.mega-menu{top:72px}.nav-shell{height:72px}.brand img{height:30px}.desktop-nav,.client-link,.contact-button{display:none}.mobile-toggle{display:block}}
+.bar,nav,.featured,button,a,.dropdown span {display:flex;align-items:center}
+.bar,.dropdown {background:white;border:1px solid #dfe8f4;box-shadow:0 5px 24px #143c7410,0 2px 5px #143c7408}
+.bar {position:fixed;inset:10px 0 auto;z-index:100;width:min(96%,1260px);height:66px;padding:0 12px 0 22px;border-radius:24px;gap:20px;font-size:14px;font-weight:600;white-space:nowrap}
+nav {flex:1;gap:6px;margin-left:clamp(8px,2.6vw,44px)}
+button,a {gap:7px;cursor:pointer;transition:color .18s,background .18s}
+.item,.featured a,.toggle {border-radius:24px;min-height:40px;padding:0 14px}
+.item:hover,.item.router-link-exact-active,.item[aria-expanded=true] {background:#f1f5fb;color:var(--blue)}
+.item svg {transition:transform .2s}
+.item[aria-expanded=true] svg {transform:rotate(180deg)}
+.featured {gap:7px;margin-inline:6px}
+.featured a,.dropdown span {color:color-mix(in srgb,var(--accent) 85%,#081b36);background:color-mix(in srgb,var(--accent) 8%,white);justify-content:center;font-weight:750}
+.featured a:hover,.featured a.router-link-exact-active {background:var(--accent);color:white}
+.login {margin-left:auto;border-left:1px solid #dde6f2;padding:5px 0 5px 20px}
+.login:hover,.all {color:var(--blue)}
+.bar .action {border-radius:24px;min-height:44px;padding:0 18px;font-size:14px;gap:9px}
+.dropdown {position:absolute;top:calc(100% + 9px);left:50%;transform:translateX(-50%);width:min(900px,94vw);display:grid;grid-template-columns:3fr 1.3fr;padding:22px 24px 0;border-radius:22px;box-shadow:0 18px 52px #0a2f5924;max-height:calc(100dvh - 98px);overflow:auto}
+.dropdown h2 {grid-column:1/-1;font-size:12px;color:#536985;font-weight:750;letter-spacing:.09em;text-transform:uppercase;margin:0 8px 10px}
+.systems {display:grid;grid-template-columns:repeat(3,1fr);padding-right:16px}
+.services {padding-left:16px;border-left:1px solid #e5ecf6}
+.dropdown a {padding:8px;gap:10px;border-radius:12px}
+.dropdown span {width:34px;height:34px;border-radius:10px}
+.dropdown a:hover,.dropdown .router-link-exact-active {background:#f5f8fd;color:var(--blue)}
+.dropdown .all {grid-column:1/-1;border-top:1px solid #e5ecf6;margin-top:16px;padding:15px 8px;border-radius:0;justify-content:center}
+.toggle {display:none}
+@media(max-width:1180px){
+  .bar {gap:14px;padding-left:14px}
+  nav {margin:0;gap:3px}
+  .item,.featured a {padding-inline:10px}
+  .login {padding-left:12px}
+}
+@media(max-width:1050px){
+  nav {display:none}
+  .bar {gap:8px;padding:0 10px 0 13px}
+  .toggle {display:flex;order:1;padding:0;justify-content:center;width:40px;background:#f1f5fb}
+  .bar img {width:100px}
+  .bar .action {margin-left:auto;font-size:13px;padding:0 12px;min-height:40px}
+  .mobile {display:flex;position:absolute;inset:calc(100% + 8px) 0 auto;background:white;flex-direction:column;align-items:stretch;padding:14px;max-height:calc(100dvh - 98px);overflow:auto;box-shadow:0 15px 40px #13264122;border:1px solid #dfe8f4;border-radius:22px}
+  .item {justify-content:space-between;min-height:44px;border-radius:12px}
+  .featured {margin:6px 0;flex-wrap:wrap}
+  .featured a {flex:1;min-height:44px}
+  .login {margin:6px 0 0;border:0;border-top:1px solid #e5ecf6;padding:16px 10px 6px}
+  .dropdown {position:static;transform:none;width:auto;grid-template-columns:1fr;box-shadow:none;padding:12px 0 0;border:0;overflow:visible;max-height:none}
+  .systems,.services {display:grid;grid-template-columns:repeat(auto-fit,minmax(152px,1fr));padding:0;border:0}
+  .services {margin-top:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .dropdown a {font-size:13px;padding:6px;gap:6px}
+  .dropdown .all {margin-top:6px}
+}
 </style>

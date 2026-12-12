@@ -1,0 +1,212 @@
+{
+  "hero": {
+    "label": "Sistema para Clínicas",
+    "title": "Gestão completa para sua clínica",
+    "intro": "Sistema completo para gestão de clínicas médicas. Do agendamento ao prontuário eletrônico, tudo em uma única plataforma.",
+    "resources": "Conhecer recursos",
+    "contact": "Tenho interesse"
+  },
+  "sections": [
+    {
+      "title": "Segmentos Atendidos",
+      "intro": "Soluções especializadas para todos os profissionais da saúde",
+      "tags": [
+        "Clínicas",
+        "Consultórios",
+        "Médicos",
+        "Dentistas",
+        "Fisioterapeutas",
+        "Fonoaudiólogos",
+        "Nutricionistas",
+        "Psicólogos",
+        "Terapeutas ocupacionais",
+        "Esteticistas",
+        "Profissionais da saúde"
+      ]
+    },
+    {
+      "title": "Agenda inteligente e otimizada",
+      "label": "Agenda Otimizada",
+      "intro": "É possível realizar agendamentos recorrentes, registrar faltas e comunicar com o paciente via WhatsApp."
+    },
+    {
+      "title": "Prontuário eletrônico completo e seguro",
+      "label": "Prontuário Eletrônico",
+      "items": [
+        "Prontuário eletrônico completo",
+        "Histórico médico detalhado",
+        "Prescrição digital",
+        "Atestados e laudos",
+        "Anexo de exames",
+        "Assinatura digital"
+      ]
+    },
+    {
+      "title": "Agenda inteligente e otimizada",
+      "label": "Agendamento Online",
+      "intro": "Controle total dos agendamentos com confirmação automática",
+      "cards": [
+        {
+          "title": "Agenda online",
+          "description": "Agendamento online com confirmação automática via WhatsApp."
+        },
+        {
+          "title": "Gestão de horários",
+          "description": "Controle total dos horários dos profissionais."
+        },
+        {
+          "title": "Lembretes",
+          "description": "Lembretes automáticos de consultas para pacientes."
+        }
+      ]
+    },
+    {
+      "title": "Controle Financeiro",
+      "intro": "Menos burocracia, papéis e planilhas para acompanhar receita, despesas e relatórios",
+      "cards": [
+        {
+          "title": "Orçamentos",
+          "description": "Gere orçamentos para seus pacientes avaliarem o tratamento."
+        },
+        {
+          "title": "Emissão de NFSe",
+          "description": "Emita NFSe de forma descomplicada."
+        }
+      ]
+    },
+    {
+      "title": "E muito mais pelo seu negócio",
+      "cards": [
+        {
+          "title": "Controle de caixa",
+          "description": "Controle de caixa separado entre clínica e profissional."
+        },
+        {
+          "title": "Entrada de notas",
+          "description": "De forma automática, vinculado ao site da Receita Federal."
+        },
+        {
+          "title": "Integração",
+          "description": "Comunicação discreta entre médicos (as) e secretárias (os) para facilitar e agilizar o atendimento ao cliente."
+        },
+        {
+          "title": "Cadastros e permissões",
+          "description": "Permite o cadastro ilimitado de colaboradores, define o papel que cada um desempenha e suas respectivas funcionalidades."
+        },
+        {
+          "title": "Controle de consultas",
+          "description": "Por meio do controle de consultas, você e sua equipe podem fazer uma melhor gestão de horários."
+        },
+        {
+          "title": "Gestão inteligente",
+          "description": "Aprimoré sua gestão com uma dashboard interativa, que conta com gráficos e relatórios simples de interpretar."
+        },
+        {
+          "title": "Controle de estoque",
+          "description": "Registre a venda de itens que são comercializados pela clínica."
+        }
+      ]
+    }
+  ],
+  "plansHeading": {
+    "title": "Escolha o plano ideal para sua clínica",
+    "label": "Planos",
+    "intro": "Planos flexíveis que crescem junto com o seu negócio",
+    "note": "Todos os planos incluem suporte técnico e atualizações gratuitas",
+    "contact": "Falar com especialista",
+    "column": "Comparativo",
+    "choose": "Escolher Plano",
+    "rows": [
+      "Prontuário eletrônico",
+      "Controle de agendas",
+      "Controle de pacientes",
+      "Personalização de receitas",
+      "Personalização de atestados",
+      "Controle de vendas",
+      "Controle financeiro",
+      "Emissão de relatórios"
+    ]
+  },
+  "extras": {
+    "title": "Módulos Adicionais",
+    "label": "Extras",
+    "intro": "Personalize seu sistema com funcionalidades extras"
+  },
+  "plans": [
+    {
+      "name": "Light",
+      "detail": "Até 2 profissionais",
+      "features": [
+        "Prontuário eletrônico",
+        "Controle de agendas",
+        "Controle de pacientes",
+        "Personalização de receitas",
+        "Personalização de atestados",
+        "Controle de vendas",
+        "Controle financeiro",
+        "Emissão de relatórios"
+      ]
+    },
+    {
+      "name": "Básico",
+      "detail": "4 profissionais",
+      "features": [
+        "Prontuário eletrônico",
+        "Controle de agendas",
+        "Controle de pacientes",
+        "Personalização de receitas",
+        "Personalização de atestados",
+        "Controle de vendas",
+        "Controle financeiro",
+        "Emissão de relatórios"
+      ]
+    },
+    {
+      "name": "Intermediário",
+      "detail": "6 profissionais",
+      "features": [
+        "Prontuário eletrônico",
+        "Controle de agendas",
+        "Controle de pacientes",
+        "Personalização de receitas",
+        "Personalização de atestados",
+        "Controle de vendas",
+        "Controle financeiro",
+        "Emissão de relatórios"
+      ],
+      "popular": true
+    },
+    {
+      "name": "Avançado",
+      "detail": "8 profissionais",
+      "features": [
+        "Prontuário eletrônico",
+        "Controle de agendas",
+        "Controle de pacientes",
+        "Personalização de receitas",
+        "Personalização de atestados",
+        "Controle de vendas",
+        "Controle financeiro",
+        "Emissão de relatórios"
+      ]
+    },
+    {
+      "name": "Premium",
+      "detail": "Mais de 8 profissionais",
+      "features": [
+        "Prontuário eletrônico",
+        "Controle de agendas",
+        "Controle de pacientes",
+        "Personalização de receitas",
+        "Personalização de atestados",
+        "Controle de vendas",
+        "Controle financeiro",
+        "Emissão de relatórios"
+      ]
+    }
+  ],
+  "modules": [
+    "Odontograma",
+    "NFSe"
+  ]
+}

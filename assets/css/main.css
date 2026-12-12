@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /* Custom Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
 
 /* Base Styles */
 :root {
@@ -11,7 +11,7 @@
 }
 
 html {
-  font-family: 'Poppins', system-ui, sans-serif;
+  font-family: 'Plus Jakarta Sans Variable', system-ui, sans-serif;
 }
 
 body {
@@ -126,3 +126,13 @@ body {
 .group\/marquee:hover .group-hover\/marquee\:pause {
   animation-play-state: paused;
 }
+
+:root { --blue:#095deb; --ink:#0b2144 }
+.wrap {width:min(88%,1216px);margin-inline:auto;color:var(--ink)}
+.action {
+  display:inline-flex;justify-content:center;align-items:center;gap:12px;
+  min-height:46px;padding:0 21px;font-size:15px;font-weight:700;
+  border-radius:10px;background:var(--blue);color:white;transition:background .2s;
+}
+.action:hover {background:#0047bd}
+@media(max-width:600px){.wrap {width:90%}}

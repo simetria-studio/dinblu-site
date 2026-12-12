@@ -1,0 +1,252 @@
+{
+  "hero": {
+    "label": "Sistema para Restaurantes",
+    "title": "Atende do delivery à cozinha, até a venda de balcão",
+    "intro": "",
+    "resources": "Conhecer recursos",
+    "contact": "Tenho interesse"
+  },
+  "sections": [
+    {
+      "title": "Segmentos Atendidos",
+      "intro": "Soluções perfeitas para todos os tipos de estabelecimentos",
+      "tags": [
+        "Bares",
+        "Restaurantes",
+        "Pizzarias",
+        "Delivery",
+        "Padarias",
+        "Docerias",
+        "Lanchonetes",
+        "Food Trucks"
+      ]
+    },
+    {
+      "title": "Gestão completa de mesas e comandas",
+      "label": "Controle de Comandas",
+      "items": [
+        "Divisão de conta por pessoa ou produto",
+        "Controle de mesas e comandas individuais",
+        "Gestão de garçons e comissões",
+        "Impressão de comandas e comprovantes",
+        "Histórico completo de pedidos"
+      ]
+    },
+    {
+      "title": "Delivery integrado e eficiente",
+      "label": "Delivery",
+      "intro": "Gerencie seus pedidos de delivery com facilidade e integração total",
+      "cards": [
+        {
+          "title": "Painel do entregador",
+          "description": "O entregador controla tudo em tempo real em uma tela de fácil visualização. Ele acessa o resumo de todos os pedidos, entregues ou não."
+        },
+        {
+          "title": "Integração com ifood",
+          "description": "Todos os pedidos feitos pelo aplicativo do Ifood são enviados diretamente para o sistema Food, agilizando filas e ampliando sua rede de clientes."
+        },
+        {
+          "title": "Cardápio Digital",
+          "description": "Tenha seu cardápio virtual para seus clientes solicitarem pedidos na hora e quando quiserem."
+        }
+      ]
+    },
+    {
+      "title": "Controle total da sua cozinha",
+      "label": "Gestão de Cozinha",
+      "items": [
+        "Visualização em tempo real dos pedidos",
+        "Organização de filas de preparo",
+        "Controle de tempo de preparo",
+        "Comunicação com garçons",
+        "Gestão de estoque integrada"
+      ]
+    },
+    {
+      "title": "Frente de Caixa e PDV",
+      "label": "Frente de Caixa",
+      "intro": "Tenha total controle do seu caixa e venda de forma rápida e personalizada. Emita NFCe e envie por e-mail ou WhatsApp.",
+      "items": [
+        "Controle total do caixa em tempo real",
+        "Venda rápida e personalizada",
+        "Emissão de NFCe e envio automático"
+      ]
+    },
+    {
+      "title": "E muito mais pelo seu negócio",
+      "label": "Mais recursos",
+      "intro": "Explore todos os recursos disponíveis para otimizar seu restaurante",
+      "cards": [
+        {
+          "title": "Cardápio Digital",
+          "description": "Tenha seu cardápio virtual para seus clientes solicitarem pedidos na hora e quando quiserem."
+        },
+        {
+          "title": "Gestão financeira",
+          "description": "Controle suas contas a pagar e receber, além de orçamentos e conciliação bancária. Organize seu crediário e emita boletos registrados."
+        },
+        {
+          "title": "Controle fiscal e tributário",
+          "description": "Desenvolvido para MEI, ME, Simples, Lucro Real e Lucro Presumido. Emissão dos principais documentos fiscais."
+        },
+        {
+          "title": "Controle de estoque",
+          "description": "Por meio de todas as suas entradas e saídas de documentos fiscais, o sistema Food apura todo o seu estoque de forma simples e inteligente."
+        },
+        {
+          "title": "Pedido com QR Code",
+          "description": "Sem baixar nenhum aplicativo, basta que o cliente abra a câmera do celular para escanear. Processos e pedidos organizados."
+        },
+        {
+          "title": "Painel do garçom",
+          "description": "Possibilita a abertura e fechamento de comandas, inserção de produtos e visualização da resposta da cozinha e bar. Tudo na palma da mão."
+        }
+      ]
+    }
+  ],
+  "plansHeading": {
+    "title": "Escolha o plano ideal para você",
+    "label": "Planos",
+    "intro": "Do pequeno ao grande restaurante, temos o plano perfeito para o seu negócio",
+    "note": "Todos os planos incluem suporte técnico e atualizações gratuitas",
+    "contact": "Falar com especialista",
+    "column": "Comparativo",
+    "choose": "Escolher Plano",
+    "rows": [
+      "NFe",
+      "NFCe",
+      "Cadastros gerais",
+      "Relatórios",
+      "Estoque",
+      "Produção",
+      "Pedido de venda",
+      "Controle de comandas",
+      "Controle de mesas",
+      "Controle do entregador",
+      "Gerenciador XML",
+      "Orçamento",
+      "Gestão de Documentos",
+      "Financeiro",
+      "Boleto",
+      "Pedido de compra",
+      "Sped Contribuições",
+      "Sped Fiscal"
+    ]
+  },
+  "extras": {
+    "title": "Módulos Adicionais",
+    "label": "Extras",
+    "intro": "Personalize seu sistema com funcionalidades extras"
+  },
+  "plans": [
+    {
+      "name": "Básico",
+      "detail": "Emissão ilimitada de documentos fiscais",
+      "features": [
+        "NFe",
+        "NFCe",
+        "Cadastros gerais",
+        "Relatórios",
+        "Estoque",
+        "Produção",
+        "Pedido de venda",
+        "Controle de comandas",
+        "Controle de mesas",
+        "Controle do entregador",
+        "Gerenciador XML",
+        "Orçamento",
+        "Gestão de Documentos",
+        "Sped Fiscal"
+      ]
+    },
+    {
+      "name": "Intermediário",
+      "detail": "Emissão ilimitada de documentos fiscais",
+      "features": [
+        "NFe",
+        "NFCe",
+        "Cadastros gerais",
+        "Relatórios",
+        "Estoque",
+        "Produção",
+        "Pedido de venda",
+        "Controle de comandas",
+        "Controle de mesas",
+        "Controle do entregador",
+        "Gerenciador XML",
+        "Orçamento",
+        "Gestão de Documentos",
+        "Financeiro",
+        "Sped Fiscal"
+      ],
+      "popular": true
+    },
+    {
+      "name": "Avançado",
+      "detail": "Emissão ilimitada de documentos fiscais",
+      "features": [
+        "NFe",
+        "NFCe",
+        "Cadastros gerais",
+        "Relatórios",
+        "Estoque",
+        "Produção",
+        "Pedido de venda",
+        "Controle de comandas",
+        "Controle de mesas",
+        "Controle do entregador",
+        "Gerenciador XML",
+        "Orçamento",
+        "Gestão de Documentos",
+        "Financeiro",
+        "Boleto",
+        "Pedido de compra",
+        "Sped Fiscal"
+      ]
+    },
+    {
+      "name": "Premium",
+      "detail": "Emissão ilimitada de documentos fiscais",
+      "features": [
+        "NFe",
+        "NFCe",
+        "Cadastros gerais",
+        "Relatórios",
+        "Estoque",
+        "Produção",
+        "Pedido de venda",
+        "Controle de comandas",
+        "Controle de mesas",
+        "Controle do entregador",
+        "Gerenciador XML",
+        "Orçamento",
+        "Gestão de Documentos",
+        "Financeiro",
+        "Boleto",
+        "Pedido de compra",
+        "Sped Contribuições",
+        "Sped Fiscal"
+      ]
+    }
+  ],
+  "modules": [
+    "QR Code",
+    "Painel do Garçom",
+    "Cardápio Digital (Delivery)",
+    "Integração iFood",
+    "Tef Sitef",
+    "Adicional Tef",
+    "Frete por KM",
+    "Integração Pix",
+    "Assinador",
+    "SEUPOS",
+    "SEUPOS + STONE",
+    "STONE Connect",
+    "Anota aí",
+    "WhatsApp",
+    "Boleto",
+    "VERO Connect",
+    "Mercado Pago Connect",
+    "Promoção"
+  ]
+}

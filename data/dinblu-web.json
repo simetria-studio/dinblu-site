@@ -1,0 +1,428 @@
+{
+  "hero": {
+    "label": "Sistema de Gestão Empresarial",
+    "title": "Tão fácil de mexer que é para todo mundo",
+    "intro": "Sistema web completo para gestão empresarial. Controle suas vendas, estoque, financeiro e documentos fiscais em um só lugar.",
+    "resources": "Conhecer recursos",
+    "contact": "Agendar demonstração"
+  },
+  "sections": [
+    {
+      "title": "Segmentos Atendidos",
+      "intro": "Soluções personalizadas para diversos tipos de negócio",
+      "tags": [
+        "Autopeças e oficinas",
+        "Lojas de calçados",
+        "Caça e pesca",
+        "Lojas de departamentos",
+        "Conveniências",
+        "Lojas de doces e alimentos",
+        "Livrarias e papelarias",
+        "Lojas de móveis e eletrodomésticos",
+        "Lojas de cosméticos",
+        "Lojas de materiais esportivos",
+        "Lojas de bijuterias",
+        "Lojas de presentes e variedades",
+        "Lojas de brinquedos",
+        "Materiais de construção e ferragens",
+        "Hortifruti e verduraria",
+        "Mercados e açougues",
+        "Joalherias, óticas e relojoarias",
+        "Prestadores de serviços e outros",
+        "Panificadoras e cafeterias",
+        "Lojas de roupas e acessórios"
+      ]
+    },
+    {
+      "title": "Tudo que você precisa em um só lugar",
+      "label": "Recursos principais",
+      "intro": "Simplifique a gestão do seu negócio com nossas soluções integradas",
+      "cards": [
+        {
+          "title": "Sistema 100% Web",
+          "description": "Acesse de qualquer lugar, em qualquer dispositivo, sem precisar instalar nada."
+        },
+        {
+          "title": "Segurança Total",
+          "description": "Seus dados protegidos com os mais altos padrões de segurança e backup automático."
+        },
+        {
+          "title": "Suporte Especializado",
+          "description": "Equipe técnica pronta para ajudar quando você precisar, todos os dias."
+        }
+      ]
+    },
+    {
+      "title": "Emissão de notas fiscais e documentos fiscais",
+      "label": "Documentos Fiscais",
+      "cards": [
+        {
+          "title": "Documentos emitidos",
+          "terms": [
+            [
+              "NFe",
+              "Nota Fiscal Eletrônica"
+            ],
+            [
+              "NFCe",
+              "Nota Fiscal de Consumidor"
+            ],
+            [
+              "NFSe",
+              "Nota Fiscal de Serviço"
+            ],
+            [
+              "MDFe",
+              "Manifesto Eletrônico"
+            ],
+            [
+              "CTe",
+              "Conhecimento de Transporte"
+            ],
+            [
+              "SAT",
+              "Sistema de Automação"
+            ]
+          ]
+        },
+        {
+          "title": "Integração completa",
+          "items": [
+            "Integrado com 98% das Prefeituras do Brasil",
+            "Atende a legislação de todos os estados",
+            "Importação automática de XML",
+            "Validação automática de documentos",
+            "Integração com certificado digital"
+          ]
+        },
+        {
+          "title": "Entrada de Notas",
+          "description": "De forma automática, vinculado ao site da Receita Federal.",
+          "stat": "98% das prefeituras integradas"
+        }
+      ]
+    },
+    {
+      "title": "Controle de vendas",
+      "label": "Gestão de Vendas",
+      "intro": "Do orçamento à entrega, gerencie todo o processo de vendas em um só lugar",
+      "cards": [
+        {
+          "title": "Pedido de venda e OS",
+          "description": "Crie sua venda de forma descomplicada e, por meio dela, você pode emitir documentos fiscais. Crie ordem de serviço e tenha controle de tudo que acontece no seu negócio."
+        },
+        {
+          "title": "Cotações e compras",
+          "description": "Elimine desistências e barreiras na hora de formalizar parcerias e negócios, oferecendo uma experiência simples e segura no ato de colher assinaturas."
+        },
+        {
+          "title": "Orçamento e condicional",
+          "description": "Envie orçamentos de forma inteligente. Personalize as informações do seu condicional para o seu cliente e envie do seu e-mail, Whatsapp."
+        },
+        {
+          "title": "Geração de contratos",
+          "description": "Controle e histórico de negociações com cobrança que serão realizadas mês a mês."
+        },
+        {
+          "title": "Venda externa e futura",
+          "description": "Venda para o seu cliente e tenha o controle apurado do que já foi entregue e faturado."
+        },
+        {
+          "title": "Geração de romaneios",
+          "description": "Facilite o carregamento de mercadorias que serão entregues pela sua transportadora."
+        }
+      ]
+    },
+    {
+      "title": "Controle fiscal e Contábil",
+      "label": "Contabilidade",
+      "intro": "Desenvolvido para MEI, ME, Simples, Lucro Real e Lucro Presumido. Emissão dos principais documentos fiscais.",
+      "cards": [
+        {
+          "title": "Documentos emitidos",
+          "items": [
+            "Sintegra",
+            "Sped Fiscal",
+            "Contribuições",
+            "Bloco K"
+          ]
+        },
+        {
+          "title": "Painel do Contador",
+          "description": "Facilite o contato com o seu contador. Ele terá todos os documentos recebidos e enviados pela sua empresa de forma imediata e gratuita.",
+          "items": [
+            "Integração automática e gratuita"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Frente de caixa e PDV",
+      "label": "Ponto de Venda",
+      "intro": "Controle toda a movimentação de caixa da sua loja física e virtual.",
+      "cards": [
+        {
+          "title": "Controle de caixa",
+          "description": "Abra e feche seu caixa de forma rápida e tenha os seus resultados de venda de forma simples e apurada."
+        },
+        {
+          "title": "Venda rápida",
+          "description": "Em poucos cliques você consegue efetuar sua venda de forma rápida e descomplicada."
+        },
+        {
+          "title": "NFCe",
+          "description": "Emita NFCe pelo celular e envie por e-mail ou whatsapp com facilidade."
+        },
+        {
+          "title": "Força de vendas",
+          "description": "Potencialize e gerencie sua área comercial com a padronização de vendas. É possível inserir imagens nos produtos e gerar a NFC-e. Realize a venda diretamente com o cliente ou transfira o pedido para ser faturado na empresa."
+        }
+      ]
+    },
+    {
+      "title": "Funcionalidades completas para seu negócio",
+      "label": "Mais recursos",
+      "intro": "Explore todos os recursos disponíveis para otimizar sua gestão",
+      "cards": [
+        {
+          "title": "Gestão Financeira",
+          "items": [
+            "Contas a pagar e receber",
+            "Conciliação bancária",
+            "Fluxo de caixa",
+            "DRE gerencial",
+            "Multi-bancos",
+            "Controle de cheques"
+          ]
+        },
+        {
+          "title": "Controle de Estoque",
+          "items": [
+            "Controle por lote e validade",
+            "Múltiplos locais de estoque",
+            "Inventário físico",
+            "Código de barras",
+            "Composição de produtos",
+            "Controle de série"
+          ]
+        },
+        {
+          "title": "Gestão de Pessoas",
+          "items": [
+            "Cadastro de funcionários",
+            "Controle de comissões",
+            "Metas por vendedor",
+            "Níveis de acesso",
+            "Registro de atividades",
+            "Multi-empresas"
+          ]
+        },
+        {
+          "title": "Integrações",
+          "items": [
+            "Marketplaces",
+            "E-commerce",
+            "Contabilidade",
+            "Bancos",
+            "Certificado Digital",
+            "APIs disponíveis"
+          ]
+        }
+      ]
+    }
+  ],
+  "plansHeading": {
+    "title": "Escolha o plano ideal para você",
+    "label": "Planos",
+    "intro": "Do MEI à grande empresa, temos o plano perfeito para o seu negócio",
+    "note": "Todos os planos incluem suporte técnico e atualizações gratuitas",
+    "contact": "Falar com especialista",
+    "column": "Comparativo",
+    "choose": "Escolher Plano",
+    "rows": [
+      "NFe",
+      "NFSe",
+      "NFCe",
+      "Cadastro",
+      "Relatórios",
+      "Estoque",
+      "Pedido de venda",
+      "Orçamento",
+      "Gestão de Documentos",
+      "CTe",
+      "MDFe",
+      "CTe OS",
+      "Gerenciador XML",
+      "Produção",
+      "Ordem de serviço",
+      "Financeiro",
+      "Contrato",
+      "Pedido de compra",
+      "Boleto",
+      "Averbação",
+      "Sped Contribuições",
+      "Sped Fiscal"
+    ]
+  },
+  "extras": {
+    "title": "Módulos Adicionais",
+    "label": "Extras",
+    "intro": "Personalize seu sistema com funcionalidades extras"
+  },
+  "plans": [
+    {
+      "name": "MEI",
+      "detail": "Emissão de até 15 documentos fiscais/mês",
+      "features": [
+        "NFe",
+        "NFSe",
+        "NFCe",
+        "Cadastro",
+        "Relatórios",
+        "Estoque",
+        "Pedido de venda",
+        "Orçamento",
+        "Gestão de Documentos",
+        "Produção",
+        "Ordem de serviço",
+        "Financeiro",
+        "Sped Fiscal"
+      ]
+    },
+    {
+      "name": "Contador",
+      "detail": "Emissão de até 10 documentos fiscais/mês",
+      "features": [
+        "NFe",
+        "NFSe",
+        "NFCe",
+        "Cadastro",
+        "Relatórios",
+        "Estoque",
+        "Pedido de venda",
+        "Orçamento",
+        "Gestão de Documentos",
+        "CTe",
+        "MDFe",
+        "CTe OS",
+        "Sped Fiscal"
+      ]
+    },
+    {
+      "name": "Básico",
+      "detail": "Emissão ilimitada de documentos fiscais",
+      "features": [
+        "NFe",
+        "NFSe",
+        "NFCe",
+        "Cadastro",
+        "Relatórios",
+        "Estoque",
+        "Pedido de venda",
+        "Orçamento",
+        "Gestão de Documentos",
+        "CTe",
+        "MDFe",
+        "CTe OS",
+        "Gerenciador XML",
+        "Sped Fiscal"
+      ]
+    },
+    {
+      "name": "Intermediário",
+      "detail": "Emissão ilimitada de documentos fiscais",
+      "features": [
+        "NFe",
+        "NFSe",
+        "NFCe",
+        "Cadastro",
+        "Relatórios",
+        "Estoque",
+        "Pedido de venda",
+        "Orçamento",
+        "Gestão de Documentos",
+        "CTe",
+        "MDFe",
+        "CTe OS",
+        "Gerenciador XML",
+        "Produção",
+        "Ordem de serviço",
+        "Financeiro",
+        "Contrato",
+        "Sped Fiscal"
+      ],
+      "popular": true
+    },
+    {
+      "name": "Avançado",
+      "detail": "Emissão ilimitada de documentos fiscais",
+      "features": [
+        "NFe",
+        "NFSe",
+        "NFCe",
+        "Cadastro",
+        "Relatórios",
+        "Estoque",
+        "Pedido de venda",
+        "Orçamento",
+        "Gestão de Documentos",
+        "CTe",
+        "MDFe",
+        "CTe OS",
+        "Gerenciador XML",
+        "Produção",
+        "Ordem de serviço",
+        "Financeiro",
+        "Contrato",
+        "Pedido de compra",
+        "Boleto",
+        "Averbação",
+        "Sped Fiscal"
+      ]
+    },
+    {
+      "name": "Premium",
+      "detail": "Emissão ilimitada de documentos fiscais",
+      "features": [
+        "NFe",
+        "NFSe",
+        "NFCe",
+        "Cadastro",
+        "Relatórios",
+        "Estoque",
+        "Pedido de venda",
+        "Orçamento",
+        "Gestão de Documentos",
+        "CTe",
+        "MDFe",
+        "CTe OS",
+        "Gerenciador XML",
+        "Produção",
+        "Ordem de serviço",
+        "Financeiro",
+        "Contrato",
+        "Pedido de compra",
+        "Boleto",
+        "Averbação",
+        "Sped Contribuições",
+        "Sped Fiscal"
+      ]
+    }
+  ],
+  "modules": [
+    "Força de vendas",
+    "Tef Sitef",
+    "Adicional Tef",
+    "Integração Pix",
+    "Assinador",
+    "SEUPOS",
+    "SEUPOS + STONE",
+    "STONE Connect",
+    "Averbação",
+    "WhatsApp",
+    "Boleto",
+    "VERO Connect",
+    "Mercado Pago Connect",
+    "Promoção"
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "hero": {
+    "label": "Sistema para Agronegócio",
+    "title": "Gestão completa para o agronegócio",
+    "intro": "Sistema completo para gestão do agronegócio. Do campo ao financeiro, tudo em uma única plataforma.",
+    "resources": "Conhecer recursos",
+    "contact": "Tenho interesse"
+  },
+  "sections": [
+    {
+      "title": "Segmentos Atendidos",
+      "intro": "Soluções especializadas para o agronegócio",
+      "tags": [
+        "Produtor rural",
+        "Fazendas",
+        "Cooperativas",
+        "Associações",
+        "Agronegócio em geral"
+      ]
+    },
+    {
+      "title": "Emissão de documentos fiscais",
+      "cards": [
+        {
+          "title": "Documentos emitidos",
+          "items": [
+            "NFe",
+            "CTe",
+            "MDFe"
+          ]
+        },
+        {
+          "title": "Integração",
+          "description": "Atende a legislação de todos os estados."
+        },
+        {
+          "title": "Entrada de Notas",
+          "description": "De forma automática, vinculado ao site da Receita Federal."
+        }
+      ]
+    },
+    {
+      "title": "Controle Fiscal e Tributário",
+      "intro": "Chega de acumular papéis ao fazer e gerar controle fiscal. Gerencie sua propriedade de forma integrada com o Livro Caixa Digital, desenvolvido para Pessoa Física (CPF), Lucro Real e Lucro Presumido.",
+      "cards": [
+        {
+          "title": "Painel do Contador gratuito",
+          "description": "Facilite a comunicação com o seu contador. Ele terá todas os documentos recebidos e enviados pela empresa de forma imediata e gratuita."
+        }
+      ]
+    },
+    {
+      "title": "Dinblu Agro vai fazer muito mais para o seu negócio",
+      "cards": [
+        {
+          "title": "Gestão da safra",
+          "description": "Gestão da safra e das culturas de forma simples e eficiente na palma da mão."
+        },
+        {
+          "title": "Controle financeiro",
+          "description": "Controle as suas contas a pagar e receber, realize orçamentos e conciliação bancária, e emita boletos integrados com o seu banco."
+        },
+        {
+          "title": "Cadastro de imóvel rural",
+          "description": "Cadastre proprietários e imóveis rurais e gerencie tudo com facilidade."
+        },
+        {
+          "title": "Controle de estoque",
+          "description": "Por meio de todas as suas entradas e saídas de documentos fiscais, o sistema apura todo o seu estoque de forma simples e inteligente."
+        },
+        {
+          "title": "Controle de vendas",
+          "description": "Descomplique sua venda e emita documentos fiscais em um clique de forma inteligente para os seus clientes."
+        },
+        {
+          "title": "Gestão inteligente",
+          "description": "Aprimore sua gestão com uma dashboard interativa que conta com gráficos e relatórios fáceis de interpretar."
+        },
+        {
+          "title": "Controle de produção",
+          "description": "Gestão da entrada da matéria-prima até a transformação do produto acabado."
+        },
+        {
+          "title": "Emissão de etiquetas",
+          "description": "Emita etiquetas personalizadas com preço, códigos e dados variados."
+        },
+        {
+          "title": "Agro Fiscal",
+          "description": "Ideal para cooperativas. Você cadastra vários produtores rurais e emite notas fiscais independentes de forma simples e com total controle das emissões."
+        }
+      ]
+    },
+    {
+      "title": "Controle total da sua produção",
+      "label": "Gestão Rural",
+      "items": [
+        "Controle de safras e talhões",
+        "Gestão de insumos e defensivos",
+        "Planejamento de produção",
+        "Controle de custos por área",
+        "Monitoramento climático",
+        "Gestão de maquinário"
+      ]
+    },
+    {
+      "title": "Gestão financeira completa",
+      "label": "Controle Financeiro",
+      "intro": "Controle total das suas finanças com relatórios detalhados",
+      "cards": [
+        {
+          "title": "Fluxo de caixa",
+          "description": "Controle completo das entradas e saídas financeiras."
+        },
+        {
+          "title": "Custos de produção",
+          "description": "Análise detalhada dos custos por safra e cultura."
+        },
+        {
+          "title": "Relatórios gerenciais",
+          "description": "Dashboards e relatórios personalizados para tomada de decisão."
+        }
+      ]
+    }
+  ],
+  "plansHeading": {
+    "title": "Escolha o plano ideal para você",
+    "label": "Planos",
+    "intro": "Do pequeno ao grande produtor, temos o plano perfeito para o seu negócio",
+    "note": "Todos os planos incluem suporte técnico e atualizações gratuitas",
+    "contact": "Falar com especialista",
+    "column": "Comparativo",
+    "choose": "Escolher Plano",
+    "rows": [
+      "NFe",
+      "CTe",
+      "MDFe",
+      "Cadastros gerais",
+      "Relatórios",
+      "Gerenciador XML",
+      "Orçamento",
+      "Gestão de Documentos",
+      "Livro Caixa do PR",
+      "Financeiro",
+      "Produção",
+      "Pedido de compra",
+      "Boleto"
+    ]
+  },
+  "volumesHeading": {
+    "title": "Escolha por volume de emissão",
+    "label": "Planos por Volume",
+    "intro": "Planos flexíveis baseados na quantidade de documentos fiscais emitidos mensalmente",
+    "note": "Todos os planos por volume incluem os recursos básicos de emissão fiscal",
+    "column": "Recursos",
+    "choose": "Escolher",
+    "rows": [
+      "NFe",
+      "Cadastros gerais",
+      "Cadastro de produtores rurais"
+    ]
+  },
+  "extras": {
+    "title": "Módulos Adicionais",
+    "label": "Extras",
+    "intro": "Personalize seu sistema com funcionalidades extras"
+  },
+  "plans": [
+    {
+      "name": "Light",
+      "detail": "Emissão de até 40 documentos fiscais/mês",
+      "features": [
+        "NFe",
+        "CTe",
+        "MDFe",
+        "Cadastros gerais",
+        "Relatórios",
+        "Gerenciador XML",
+        "Orçamento",
+        "Gestão de Documentos"
+      ]
+    },
+    {
+      "name": "Básico",
+      "detail": "Emissão ilimitada de documentos fiscais",
+      "features": [
+        "NFe",
+        "CTe",
+        "MDFe",
+        "Cadastros gerais",
+        "Relatórios",
+        "Gerenciador XML",
+        "Orçamento",
+        "Gestão de Documentos"
+      ]
+    },
+    {
+      "name": "Intermediário",
+      "detail": "Emissão ilimitada de documentos fiscais",
+      "features": [
+        "NFe",
+        "CTe",
+        "MDFe",
+        "Cadastros gerais",
+        "Relatórios",
+        "Gerenciador XML",
+        "Orçamento",
+        "Gestão de Documentos",
+        "Livro Caixa do PR",
+        "Financeiro",
+        "Produção",
+        "Pedido de compra"
+      ],
+      "popular": true
+    },
+    {
+      "name": "Avançado",
+      "detail": "Emissão ilimitada de documentos fiscais",
+      "features": [
+        "NFe",
+        "CTe",
+        "MDFe",
+        "Cadastros gerais",
+        "Relatórios",
+        "Gerenciador XML",
+        "Orçamento",
+        "Gestão de Documentos",
+        "Livro Caixa do PR",
+        "Financeiro",
+        "Produção",
+        "Pedido de compra",
+        "Boleto"
+      ]
+    }
+  ],
+  "volumes": [
+    {
+      "name": "A30",
+      "detail": "Até 30 docs/mês",
+      "features": [
+        "NFe",
+        "Cadastros gerais",
+        "Cadastro de produtores rurais"
+      ]
+    },
+    {
+      "name": "A60",
+      "detail": "Até 60 docs/mês",
+      "features": [
+        "NFe",
+        "Cadastros gerais",
+        "Cadastro de produtores rurais"
+      ]
+    },
+    {
+      "name": "A160",
+      "detail": "Até 160 docs/mês",
+      "features": [
+        "NFe",
+        "Cadastros gerais",
+        "Cadastro de produtores rurais"
+      ]
+    },
+    {
+      "name": "A260",
+      "detail": "Até 260 docs/mês",
+      "features": [
+        "NFe",
+        "Cadastros gerais",
+        "Cadastro de produtores rurais"
+      ]
+    },
+    {
+      "name": "A560",
+      "detail": "Até 560 docs/mês",
+      "features": [
+        "NFe",
+        "Cadastros gerais",
+        "Cadastro de produtores rurais"
+      ]
+    },
+    {
+      "name": "A900",
+      "detail": "Até 900 docs/mês",
+      "features": [
+        "NFe",
+        "Cadastros gerais",
+        "Cadastro de produtores rurais"
+      ]
+    },
+    {
+      "name": "A1200",
+      "detail": "Até 1200 docs/mês",
+      "features": [
+        "NFe",
+        "Cadastros gerais",
+        "Cadastro de produtores rurais"
+      ]
+    },
+    {
+      "name": "A2200",
+      "detail": "Até 2200 docs/mês",
+      "features": [
+        "NFe",
+        "Cadastros gerais",
+        "Cadastro de produtores rurais"
+      ]
+    },
+    {
+      "name": "A3200",
+      "detail": "Até 3200 docs/mês",
+      "features": [
+        "NFe",
+        "Cadastros gerais",
+        "Cadastro de produtores rurais"
+      ]
+    },
+    {
+      "name": "Ilimitado",
+      "detail": "Emissão ilimitada",
+      "features": [
+        "NFe",
+        "Cadastros gerais",
+        "Cadastro de produtores rurais"
+      ]
+    }
+  ],
+  "modules": [
+    "Inscrição Estadual",
+    "SEUPOS",
+    "SEUPOS + STONE",
+    "Averbação",
+    "Assinador",
+    "WhatsApp",
+    "Boleto",
+    "Promoção"
+  ]
+}

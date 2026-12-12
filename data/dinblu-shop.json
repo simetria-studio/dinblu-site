@@ -1,0 +1,201 @@
+{
+  "hero": {
+    "label": "Sistema para E-commerce",
+    "title": "Sua loja online completa e integrada",
+    "intro": "Sistema completo para e-commerce. Do cadastro de produtos à gestão de pedidos, tudo em uma única plataforma.",
+    "resources": "Conhecer recursos",
+    "contact": "Tenho interesse"
+  },
+  "sections": [
+    {
+      "title": "Controle total da sua loja online",
+      "label": "Gestão de E-commerce",
+      "items": [
+        "Gestão de produtos e variações",
+        "Controle de estoque multicanal",
+        "Gestão de pedidos centralizada",
+        "Integração com marketplaces",
+        "Automação de preços",
+        "Gestão de fretes"
+      ]
+    },
+    {
+      "title": "Para o controle de tudo",
+      "label": "Gestão Completa",
+      "cards": [
+        {
+          "title": "Controle total do negócio",
+          "description": "É possível gerenciar todos os pedidos realizados pelos seus clientes. Você ainda personaliza as etapas do processo de compra e mantém o consumidor informado sobre o andamento do pedido."
+        },
+        {
+          "title": "Integração completa",
+          "description": "Cálculo automático de frete e prazo: a loja é totalmente integrada ao Melhor Envio, fornecendo aos seus clientes o cálculo exato do prazo e preço do serviço de entrega. É possível ainda definir valores específicos de frete para intervalos de CEP."
+        },
+        {
+          "title": "Integrado ao Mercado Livre, Mercado Pago e WhatsApp",
+          "description": "Conecte sua loja aos principais canais de venda e pagamento do mercado brasileiro, aumentando suas oportunidades de negócio."
+        }
+      ]
+    },
+    {
+      "title": "Controle financeiro",
+      "intro": "Menos burocracia, papéis e planilhas para acompanhar receita, despesas e relatórios. Tudo é feito de forma automática e personalizada para atender as necessidades da sua loja.",
+      "cards": [
+        {
+          "title": "Controle de estoque",
+          "description": "Acompanhe o seu estoque em tempo real."
+        },
+        {
+          "title": "Controle de pedidos",
+          "description": "É possível controlar os pedidos feitos pelos seus clientes."
+        },
+        {
+          "title": "Importação de XML",
+          "description": "É possível importar produtos sem esforço, por meio de notas fiscais no formato XML."
+        }
+      ]
+    },
+    {
+      "title": "Segurança: atende integralmente à LGPD",
+      "label": "Segurança e Conformidade",
+      "intro": "Não se preocupe! A loja conta com mecanismos para evitar fraudes, como a validação de contas e e-mails, e atende todos os quesitos da Lei Geral de Proteção de Dados (LGPD)."
+    },
+    {
+      "title": "Catálogo de produtos",
+      "label": "Organização",
+      "intro": "É possível criar atributos personalizados para cada item da sua loja. Os produtos podem ser agrupados em categorias para facilitar a navegação de seus clientes."
+    },
+    {
+      "title": "Venda em todos os canais",
+      "label": "Integração com Marketplaces",
+      "intro": "Integração completa com os principais marketplaces do mercado",
+      "cards": [
+        {
+          "title": "Mercado Livre",
+          "description": "Integração completa com o maior marketplace da América Latina."
+        },
+        {
+          "title": "Amazon",
+          "description": "Venda seus produtos na maior loja online do mundo."
+        },
+        {
+          "title": "Shopee",
+          "description": "Alcance milhões de compradores na plataforma asiática."
+        }
+      ]
+    }
+  ],
+  "plansHeading": {
+    "title": "Escolha o plano ideal para sua loja virtual",
+    "label": "Planos",
+    "intro": "Planos flexíveis que crescem junto com o seu e-commerce",
+    "note": "Todos os planos incluem suporte técnico e atualizações gratuitas",
+    "contact": "Falar com especialista",
+    "column": "Comparativo",
+    "choose": "Escolher Plano",
+    "groups": {
+      "Subdomínio gratuito": "Recursos gerais",
+      "Checkout transparente": "Formas de pagamento",
+      "Melhor envio": "Formas de envio",
+      "Integração Dinblu Web": "Gestão"
+    },
+    "rows": [
+      "Subdomínio gratuito",
+      "Certificado SSL gratuito",
+      "Cadastro de produtos XML",
+      "Gerenciamento de clientes",
+      "Relatório de vendas",
+      "Gerenciamento das etapas de venda",
+      "Pedidos manuais",
+      "Temas gratuitos disponíveis",
+      "Integração Whatsapp",
+      "Integração Mercado livre",
+      "Checkout transparente",
+      "Mercado Pago",
+      "Pagamento local",
+      "Melhor envio",
+      "Integração Dinblu Web"
+    ]
+  },
+  "plans": [
+    {
+      "name": "Básico",
+      "detail": "Cadastro de até 50 produtos",
+      "features": [
+        "Subdomínio gratuito",
+        "Certificado SSL gratuito",
+        "Cadastro de produtos XML",
+        "Gerenciamento de clientes",
+        "Relatório de vendas",
+        "Gerenciamento das etapas de venda",
+        "Temas gratuitos disponíveis",
+        "Checkout transparente",
+        "Mercado Pago"
+      ]
+    },
+    {
+      "name": "Intermediário",
+      "detail": "Cadastro de até 100 produtos",
+      "features": [
+        "Subdomínio gratuito",
+        "Certificado SSL gratuito",
+        "Cadastro de produtos XML",
+        "Gerenciamento de clientes",
+        "Relatório de vendas",
+        "Gerenciamento das etapas de venda",
+        "Pedidos manuais",
+        "Temas gratuitos disponíveis",
+        "Integração Whatsapp",
+        "Integração Mercado livre",
+        "Checkout transparente",
+        "Mercado Pago",
+        "Pagamento local",
+        "Melhor envio",
+        "Integração Dinblu Web"
+      ]
+    },
+    {
+      "name": "Avançado",
+      "detail": "Cadastro de até 200 produtos",
+      "features": [
+        "Subdomínio gratuito",
+        "Certificado SSL gratuito",
+        "Cadastro de produtos XML",
+        "Gerenciamento de clientes",
+        "Relatório de vendas",
+        "Gerenciamento das etapas de venda",
+        "Pedidos manuais",
+        "Temas gratuitos disponíveis",
+        "Integração Whatsapp",
+        "Integração Mercado livre",
+        "Checkout transparente",
+        "Mercado Pago",
+        "Pagamento local",
+        "Melhor envio",
+        "Integração Dinblu Web"
+      ],
+      "popular": true
+    },
+    {
+      "name": "Premium",
+      "detail": "Cadastro ilimitado de produtos",
+      "features": [
+        "Subdomínio gratuito",
+        "Certificado SSL gratuito",
+        "Cadastro de produtos XML",
+        "Gerenciamento de clientes",
+        "Relatório de vendas",
+        "Gerenciamento das etapas de venda",
+        "Pedidos manuais",
+        "Temas gratuitos disponíveis",
+        "Integração Whatsapp",
+        "Integração Mercado livre",
+        "Checkout transparente",
+        "Mercado Pago",
+        "Pagamento local",
+        "Melhor envio",
+        "Integração Dinblu Web"
+      ]
+    }
+  ]
+}

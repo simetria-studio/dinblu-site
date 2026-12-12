@@ -1,0 +1,247 @@
+{
+  "hero": {
+    "label": "Sistema para Pet Shops",
+    "title": "Gestão completa para seu Pet Shop",
+    "intro": "Sistema completo para gestão de pet shops. Do agendamento à gestão financeira, tudo em uma única plataforma.",
+    "resources": "Conhecer recursos",
+    "contact": "Tenho interesse"
+  },
+  "sections": [
+    {
+      "title": "Agenda inteligente e otimizada",
+      "label": "Agenda Otimizada",
+      "intro": "É possível realizar agendamentos recorrentes, registrar faltas e comunicar com o cliente via WhatsApp."
+    },
+    {
+      "title": "Para o controle de tudo",
+      "cards": [
+        {
+          "title": "Prontuário eletrônico",
+          "description": "Registre informações, anexe imagens e exames para acompanhar todo o histórico do pet. Compartilhe o prontuário com outros profissionais do pet shop para um atendimento mais completo e eficaz."
+        },
+        {
+          "title": "Controle de atendimento",
+          "description": "Mantenha o registro completo dos atendimentos, vacinações, exames, cirurgias, banho e tosa. Envie lembretes para os seus clientes via WhatsApp para evitar esquecimentos e faltas."
+        }
+      ]
+    },
+    {
+      "title": "Controle Fiscal e Contábil",
+      "intro": "Emita NFe, NFCe, CTe e NFSe de forma descomplicada.",
+      "cards": [
+        {
+          "title": "Painel do Contador",
+          "description": "Facilite o contato com o seu contador. Ele terá todas as documentos recebidos e enviados pela sua empresa de forma imediata e gratuita."
+        }
+      ]
+    },
+    {
+      "title": "Agenda inteligente para seu Pet Shop",
+      "label": "Agendamento Online",
+      "items": [
+        "Agendamento online para tutores",
+        "Confirmação automática via WhatsApp",
+        "Controle de horários dos profissionais",
+        "Histórico de atendimentos",
+        "Bloqueio de horários",
+        "Gestão de filas de espera"
+      ]
+    },
+    {
+      "title": "Controle completo dos pets e tutores",
+      "label": "Gestão de Clientes",
+      "intro": "Mantenha um histórico detalhado de cada pet e seu tutor",
+      "cards": [
+        {
+          "title": "Cadastro completo",
+          "description": "Mantenha todos os dados dos pets e tutores organizados."
+        },
+        {
+          "title": "Histórico médico",
+          "description": "Acompanhe todo o histórico de atendimentos e vacinas."
+        },
+        {
+          "title": "Fidelização",
+          "description": "Programa de pontos e descontos para fidelizar seus clientes."
+        }
+      ]
+    },
+    {
+      "title": "E muito mais pelo seu negócio",
+      "cards": [
+        {
+          "title": "Internações",
+          "description": "Para assegurar as hospedagens dos pets, todas as reservas ficam registradas no sistema, para que você tenha controle de tudo."
+        },
+        {
+          "title": "Hospedagem do pet",
+          "description": "Para assegurar as hospedagens dos pets, todas as reservas ficam registradas no sistema."
+        },
+        {
+          "title": "Cadastro de raça, espécie e pet",
+          "description": "Permite o cadastro completo do pet, espécie ou raça. Cada perfil possibilita adicionar raça de preferência, aniversário, vacinas e fotos."
+        },
+        {
+          "title": "Vacinas",
+          "description": "Possibilita aos veterinários coletar e inserir informações sobre animais internados, incluindo histórico de atendimentos, exames e prescrições de medicamentos."
+        },
+        {
+          "title": "Modelo de documento",
+          "description": "Controle de caixa separado entre clínica e pet shop."
+        }
+      ]
+    }
+  ],
+  "plansHeading": {
+    "title": "Escolha o plano ideal para seu Pet Shop",
+    "label": "Planos",
+    "intro": "Planos flexíveis que crescem junto com o seu negócio",
+    "note": "Todos os planos incluem suporte técnico e atualizações gratuitas",
+    "contact": "Falar com especialista",
+    "column": "Comparativo",
+    "choose": "Escolher Plano",
+    "rows": [
+      "NFe",
+      "NFCe",
+      "NFSe",
+      "Cadastros gerais",
+      "Controle de agenda",
+      "Controle de estoque",
+      "Gerenciamento de vendas",
+      "Prontuário eletrônico",
+      "Anamnese",
+      "Relatórios",
+      "Personalização de receitas",
+      "Controle de atendimento",
+      "Gerenciador XML",
+      "Orçamento",
+      "Gestão de Documentos",
+      "Controle Financeiro",
+      "Boleto",
+      "Pedido de compra",
+      "Sped Contribuições",
+      "Sped Fiscal"
+    ]
+  },
+  "extras": {
+    "title": "Módulos Adicionais",
+    "label": "Extras",
+    "intro": "Personalize seu sistema com funcionalidades extras"
+  },
+  "plans": [
+    {
+      "name": "Básico",
+      "detail": "Até 10 profissionais",
+      "features": [
+        "NFe",
+        "NFCe",
+        "NFSe",
+        "Cadastros gerais",
+        "Controle de agenda",
+        "Controle de estoque",
+        "Gerenciamento de vendas",
+        "Prontuário eletrônico",
+        "Anamnese",
+        "Relatórios",
+        "Personalização de receitas",
+        "Controle de atendimento",
+        "Gerenciador XML",
+        "Orçamento",
+        "Gestão de Documentos",
+        "Sped Fiscal"
+      ]
+    },
+    {
+      "name": "Intermediário",
+      "detail": "11 a 20 profissionais",
+      "features": [
+        "NFe",
+        "NFCe",
+        "NFSe",
+        "Cadastros gerais",
+        "Controle de agenda",
+        "Controle de estoque",
+        "Gerenciamento de vendas",
+        "Prontuário eletrônico",
+        "Anamnese",
+        "Relatórios",
+        "Personalização de receitas",
+        "Controle de atendimento",
+        "Gerenciador XML",
+        "Orçamento",
+        "Gestão de Documentos",
+        "Controle Financeiro",
+        "Sped Fiscal"
+      ],
+      "popular": true
+    },
+    {
+      "name": "Avançado",
+      "detail": "21 a 30 profissionais",
+      "features": [
+        "NFe",
+        "NFCe",
+        "NFSe",
+        "Cadastros gerais",
+        "Controle de agenda",
+        "Controle de estoque",
+        "Gerenciamento de vendas",
+        "Prontuário eletrônico",
+        "Anamnese",
+        "Relatórios",
+        "Personalização de receitas",
+        "Controle de atendimento",
+        "Gerenciador XML",
+        "Orçamento",
+        "Gestão de Documentos",
+        "Controle Financeiro",
+        "Boleto",
+        "Pedido de compra",
+        "Sped Fiscal"
+      ]
+    },
+    {
+      "name": "Premium",
+      "detail": "Mais de 30 profissionais",
+      "features": [
+        "NFe",
+        "NFCe",
+        "NFSe",
+        "Cadastros gerais",
+        "Controle de agenda",
+        "Controle de estoque",
+        "Gerenciamento de vendas",
+        "Prontuário eletrônico",
+        "Anamnese",
+        "Relatórios",
+        "Personalização de receitas",
+        "Controle de atendimento",
+        "Gerenciador XML",
+        "Orçamento",
+        "Gestão de Documentos",
+        "Controle Financeiro",
+        "Boleto",
+        "Pedido de compra",
+        "Sped Contribuições",
+        "Sped Fiscal"
+      ]
+    }
+  ],
+  "modules": [
+    "Hospedagem do animal",
+    "Controle de vacinas",
+    "Combos",
+    "Tef Sitef",
+    "Adicional Tef",
+    "Integração Pix",
+    "Assinador",
+    "SEUPOS",
+    "SEUPOS + STONE",
+    "STONE Connect",
+    "WhatsApp",
+    "Boleto",
+    "VERO Connect",
+    "Mercado Pago Connect",
+    "Promoção"
+  ]
+}

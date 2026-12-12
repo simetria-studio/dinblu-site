@@ -53,7 +53,7 @@
 
       <!-- CTA -->
       <div class="text-center mt-16">
-        <NuxtLink to="https://https://dinblu.com.br/contato"
+        <NuxtLink to="/contato"
           class="inline-flex items-center px-8 py-4 bg-dinblu text-white rounded-full
           font-semibold hover:bg-dinblu-700 transition-all duration-300 group">
           <span>Comece agora</span>

@@ -1,0 +1,254 @@
+{
+  "hero": {
+    "label": "Sistema para Salões de Beleza",
+    "title": "Gestão completa para seu salão de beleza",
+    "intro": "Do agendamento ao controle financeiro, tudo em uma única plataforma. Simplifique a gestão do seu salão e encante seus clientes.",
+    "resources": "Conhecer recursos",
+    "contact": "Agendar demonstração"
+  },
+  "sections": [
+    {
+      "title": "Segmentos Atendidos",
+      "intro": "Soluções personalizadas para profissionais da beleza",
+      "tags": [
+        "Salões",
+        "Clínicas de estética",
+        "Esmaltarias",
+        "Estúdios",
+        "SPAs",
+        "Centros de beleza",
+        "Profissionais liberais"
+      ]
+    },
+    {
+      "title": "Controle de agenda e link de agendamento",
+      "label": "Agendamento Online",
+      "intro": "Com a agenda on-line, o próprio cliente escolhe o melhor horário e você controla tudo de qualquer lugar. Ganhe tempo com lembretes automáticos para evitar atrasos e cancelamentos."
+    },
+    {
+      "title": "Controle total do seu salão",
+      "label": "Gestão do Salão",
+      "items": [
+        "Agendamento online integrado com WhatsApp",
+        "Controle de agenda por profissional",
+        "Gestão de comissões personalizada",
+        "Cadastro completo de clientes",
+        "Controle de estoque e produtos",
+        "Histórico de atendimentos"
+      ]
+    },
+    {
+      "title": "Gestão financeira completa",
+      "label": "Controle Financeiro",
+      "intro": "Controle total das suas finanças com relatórios detalhados",
+      "cards": [
+        {
+          "title": "Fluxo de Caixa",
+          "description": "Controle completo de entradas e saídas, com categorização e relatórios detalhados."
+        },
+        {
+          "title": "Comissionamento",
+          "description": "Cálculo automático de comissões por profissional, serviço ou produto vendido."
+        },
+        {
+          "title": "Relatórios Gerenciais",
+          "description": "Dashboards e indicadores para acompanhamento do desempenho do seu salão."
+        }
+      ]
+    },
+    {
+      "title": "E muito mais pelo seu negócio",
+      "cards": [
+        {
+          "title": "Gestão Fiscal",
+          "description": "Leve sua empresa aos melhores caminhos quando o assunto é legislação.",
+          "items": [
+            "NFe",
+            "NFCe",
+            "Livros fiscais"
+          ]
+        },
+        {
+          "title": "Histórico de clientes",
+          "description": "Acesse todos os atendimentos realizados, consulte aniversariantes e ainda deixe uma mensagem automática via notificação a eles."
+        },
+        {
+          "title": "Pedido de compras",
+          "description": "Acesse o catálogo de produtos de seu distribuidor e gerencie os pedidos diretamente dentro da plataforma."
+        },
+        {
+          "title": "Modelo de documento",
+          "description": "Aprimore sua gestão com uma dashboard interativa que conta com gráficos e relatórios simples de interpretar, e tenha em tempo real relatórios personalizados."
+        }
+      ]
+    }
+  ],
+  "plansHeading": {
+    "title": "Escolha o plano ideal para você",
+    "label": "Planos",
+    "intro": "Do pequeno ao grande salão, temos o plano perfeito para o seu negócio",
+    "note": "Todos os planos incluem suporte técnico e atualizações gratuitas",
+    "contact": "Falar com especialista",
+    "column": "Comparativo",
+    "choose": "Escolher Plano",
+    "rows": [
+      "Cadastro",
+      "Relatórios",
+      "Estoque",
+      "Pedido de venda",
+      "Controle de comandas",
+      "Controle de agenda",
+      "Gerenciamento de comissões",
+      "Orçamento",
+      "Gestão de Documentos",
+      "Link de Agendamento/ Qr Code",
+      "NFe",
+      "NFSe",
+      "NFCe",
+      "Geração XML",
+      "Financeiro",
+      "Ordem de serviço",
+      "Produção",
+      "Boleto",
+      "Pedido de compra",
+      "Sped Contribuições",
+      "Sped Fiscal"
+    ]
+  },
+  "extras": {
+    "title": "Módulos Adicionais",
+    "label": "Extras",
+    "intro": "Personalize seu sistema com funcionalidades extras"
+  },
+  "plans": [
+    {
+      "name": "Light",
+      "detail": "1 a 4 profissionais",
+      "features": [
+        "Cadastro",
+        "Relatórios",
+        "Estoque",
+        "Pedido de venda",
+        "Controle de comandas",
+        "Controle de agenda",
+        "Gerenciamento de comissões",
+        "Orçamento",
+        "Gestão de Documentos",
+        "Sped Fiscal"
+      ]
+    },
+    {
+      "name": "Básico",
+      "detail": "5 a 10 profissionais",
+      "features": [
+        "Cadastro",
+        "Relatórios",
+        "Estoque",
+        "Pedido de venda",
+        "Controle de comandas",
+        "Controle de agenda",
+        "Gerenciamento de comissões",
+        "Orçamento",
+        "Gestão de Documentos",
+        "Link de Agendamento/ Qr Code",
+        "NFe",
+        "NFSe",
+        "NFCe",
+        "Geração XML",
+        "Sped Fiscal"
+      ]
+    },
+    {
+      "name": "Intermediário",
+      "detail": "11 a 20 profissionais",
+      "features": [
+        "Cadastro",
+        "Relatórios",
+        "Estoque",
+        "Pedido de venda",
+        "Controle de comandas",
+        "Controle de agenda",
+        "Gerenciamento de comissões",
+        "Orçamento",
+        "Gestão de Documentos",
+        "Link de Agendamento/ Qr Code",
+        "NFe",
+        "NFSe",
+        "NFCe",
+        "Geração XML",
+        "Financeiro",
+        "Ordem de serviço",
+        "Produção",
+        "Sped Fiscal"
+      ],
+      "popular": true
+    },
+    {
+      "name": "Avançado",
+      "detail": "21 a 30 profissionais",
+      "features": [
+        "Cadastro",
+        "Relatórios",
+        "Estoque",
+        "Pedido de venda",
+        "Controle de comandas",
+        "Controle de agenda",
+        "Gerenciamento de comissões",
+        "Orçamento",
+        "Gestão de Documentos",
+        "Link de Agendamento/ Qr Code",
+        "NFe",
+        "NFSe",
+        "NFCe",
+        "Geração XML",
+        "Financeiro",
+        "Ordem de serviço",
+        "Produção",
+        "Boleto",
+        "Pedido de compra",
+        "Sped Fiscal"
+      ]
+    },
+    {
+      "name": "Premium",
+      "detail": "Mais de 30 profissionais",
+      "features": [
+        "Cadastro",
+        "Relatórios",
+        "Estoque",
+        "Pedido de venda",
+        "Controle de comandas",
+        "Controle de agenda",
+        "Gerenciamento de comissões",
+        "Orçamento",
+        "Gestão de Documentos",
+        "Link de Agendamento/ Qr Code",
+        "NFe",
+        "NFSe",
+        "NFCe",
+        "Geração XML",
+        "Financeiro",
+        "Ordem de serviço",
+        "Produção",
+        "Boleto",
+        "Pedido de compra",
+        "Sped Contribuições",
+        "Sped Fiscal"
+      ]
+    }
+  ],
+  "modules": [
+    "Tef Sitef",
+    "Adicional Tef",
+    "Integração Pix",
+    "Assinador",
+    "SEUPOS",
+    "SEUPOS + STONE",
+    "STONE Connect",
+    "WhatsApp",
+    "Boleto",
+    "VERO Connect",
+    "Mercado Pago Connect",
+    "Promoção"
+  ]
+}
