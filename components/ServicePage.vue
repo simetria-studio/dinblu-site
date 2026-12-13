@@ -29,7 +29,10 @@ useSeoMeta({ title: props.label + ' | Dinblu', description: props.intro })
       </div>
     </section>
     <div class="wrap">
-      <section id="exemplos" class="block-space">
+      <section v-if="$slots.gallery" id="exemplos" class="block-space">
+        <slot name="gallery"/>
+      </section>
+      <section v-if="examples?.length" :id="$slots.gallery ? undefined : 'exemplos'" class="block-space">
         <h2>{{ heading }}</h2>
         <div class="trio">
           <article v-for="[icon, name, description] in examples" :key="name">

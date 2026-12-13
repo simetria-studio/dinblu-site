@@ -1,4 +1,7 @@
 <script setup>
+import PortfolioBooking from '~/components/PortfolioBooking.vue'
+import { brands } from '~/data/portfolio'
+const brand = brands.pizzaria
 definePageMeta({ layout:'blank' })
 useSeoMeta({title:'Monte sua pizza | Portfólio Dinblu',robots:'noindex'})
 
@@ -80,6 +83,8 @@ const favorite = availableFlavors.find(f => f.id === initial)
 if (favorite) toggleFlavor(favorite)
 const cart = ref([])
 const total = computed(() => cart.value.reduce((sum,item) => sum + item.price,0).toFixed(2).replace('.',','))
+const delivery = ref(false)
+const summary = computed(()=>cart.value.map(p=>p.name).join('\n') + '\nTotal com taxas: ' + (cart.value.reduce((sum,p)=>sum+p.price,0)+(delivery.value?8:0)).toLocaleString('pt-BR',{currency:'BRL',style:'currency'}))
 function addPizza() {
   cart.value.push({
     name:selectedSize.value.name + ' · ' + selectedFlavors.value.map(f=>f.name).join(' / '),
@@ -122,6 +127,10 @@ function addPizza() {
           <div v-for="(pizza,i) in cart" :key="i" class="row">
             {{ pizza.name }} <button @click="cart.splice(i,1)">Remover</button>
           </div>
+          <div v-if="cart.length" class="checkout">
+            <label><input v-model="delivery" type="checkbox"> Entrega no bairro (+ R$ 8,00)</label>
+            <PortfolioBooking :brand="brand" label="Finalizar pedido" :order="summary" :choices="delivery ? ['Santa Felicidade','São Braz','Cascatinha'] : ['Retirada no balcão']" :times="['18h30','19h30','20h30','21h30']"/>
+          </div>
           <small>Simulação de pedido. Nenhuma cobrança será feita.</small>
         </aside>
       </div>
@@ -130,6 +139,7 @@ function addPizza() {
 </template>
 
 <style scoped>
+.checkout {display:grid;gap:12px;margin:18px 0}
 main {background:#fff6e8;min-height:100vh;padding:40px 0 80px}
 .wrap {color:#7c2b1b}
 h1,h2 {font:bold clamp(42px,5vw,74px)/1 Georgia,serif;margin:24px 0}

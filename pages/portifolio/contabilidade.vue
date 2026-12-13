@@ -14,14 +14,13 @@ const current = ref(0)
 <template>
   <main class="accounting">
     <div class="wrap">
-      <div class="identity">Norte <span>Contabilidade</span></div>
       <section>
         <div>
           <h1>Clareza para decidir o próximo passo.</h1>
           <p>Tenha um contador por perto desde a abertura da empresa até o fechamento de cada mês.</p>
           <a href="#servicos">Conheça os serviços ↓</a>
         </div>
-        <SegmentPhoto :tile="0"/>
+        <img src="/images/portfolio-contabil.jpg" alt="Revisão dos documentos de uma empresa">
       </section>
       <section id="servicos">
         <div>
@@ -34,6 +33,22 @@ const current = ref(0)
           <p>{{ services[current][1] }}</p>
         </article>
       </section>
+      <section id="processo">
+        <div><strong>Os primeiros 30 dias</strong><h2>O que acontece depois da primeira conversa?</h2></div>
+        <ol>
+          <li><b>01 · Diagnóstico</b>Você apresenta a operação, a equipe e os desafios que quer resolver. Nós mapeamos as rotinas e preparamos a proposta.</li>
+          <li><b>02 · Transição</b>Combinamos a entrega dos arquivos com o escritório anterior e organizamos os acessos e prazos em um calendário.</li>
+          <li><b>03 · Primeiro fechamento</b>Em uma reunião, passamos pelos números do mês e definimos quais indicadores acompanhar de perto.</li>
+        </ol>
+      </section>
+      <section id="equipe">
+        <img src="/images/portfolio-equipe.jpg" alt="Equipe reunida para revisar um projeto" loading="lazy">
+        <div><h2>Um escritório de bairro, também no digital.</h2>
+          <p>O Norte começou no Água Verde, entre pequenas lojas e prestadores de serviços. Hoje, acompanhamos empresas de outras cidades com reuniões por vídeo e um responsável por cada conta.</p>
+          <p>Se preferir conversar pessoalmente, o café fica por nossa conta.</p>
+          <a href="#contato">Agende uma conversa ↓</a>
+        </div>
+      </section>
     </div>
   </main>
 </template>
@@ -41,8 +56,10 @@ const current = ref(0)
 <style scoped>
 .accounting {background:#f7f8f1}
 .wrap {color:#103f38}
-.identity {padding:28px 0;border-bottom:1px solid #ccd6ce;font-weight:800;font-size:24px}
-.identity span {font-weight:450}
+img {width:100%;aspect-ratio:1.18;object-fit:cover;border-radius:12px}
+li {padding:20px 0;line-height:1.75;border-bottom:1px solid #b7c8be}
+li b {display:block;font-size:19px;margin-bottom:8px}
+#processo {border-block:1px solid #ccd6ce}
 section {display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center;padding:68px 0}
 h1,h2 {font-family:Georgia,serif;font-size:clamp(46px,5vw,78px);line-height:1.04;letter-spacing:-.045em}
 h2 {font-size:38px;margin:18px 0}

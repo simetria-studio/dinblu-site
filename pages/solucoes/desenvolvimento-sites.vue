@@ -1,5 +1,7 @@
 <script setup>
-import { Globe, ShoppingBag, PanelsTopLeft, ArrowUpRight } from '@lucide/vue'
+import { Globe, ShoppingBag, PanelsTopLeft } from '@lucide/vue'
+
+import PortfolioGallery from '~/components/PortfolioGallery.vue'
 
 const examples = [
   [Globe, 'Apresentar seus serviços', 'Quem chega por indicação quer ver trabalhos anteriores, entender como você atende e saber como pedir um orçamento. Um site institucional reúne essas respostas.'],
@@ -21,18 +23,6 @@ const examples = [
     question="O que seus clientes perguntam antes de comprar?"
     prompt="Traga as dúvidas que mais aparecem no atendimento. Elas ajudam a definir as páginas, os textos e os caminhos de contato do seu site."
   >
-    <section class="block-space">
-      <h2>Dois negócios, dois jeitos de navegar</h2>
-      <p>Explore os serviços de um escritório contábil ou monte uma pizza escolhendo tamanho e sabores. Os dois sites são demonstrações interativas.</p>
-      <div class="choices">
-        <NuxtLink class="outline-link" to="/portifolio/contabilidade">Explorar o escritório contábil <ArrowUpRight :size="16"/></NuxtLink>
-        <NuxtLink class="outline-link" to="/portifolio/pizzaria">Abrir a pizzaria <ArrowUpRight :size="16"/></NuxtLink>
-      </div>
-    </section>
+    <template #gallery><PortfolioGallery/></template>
   </ServicePage>
 </template>
-
-<style scoped>
-.choices a {color:var(--blue)}
-section p {max-width:68ch}
-</style>
