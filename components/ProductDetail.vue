@@ -80,7 +80,7 @@ main {padding-bottom:64px}
 .wide {grid-column:1/-1}
 .tags,.checklist,dl {display:grid;gap:12px;margin:20px 0 0;padding:0;list-style:none}
 .tags {display:flex;flex-wrap:wrap;gap:8px}
-.tags li,dl div {background:#f2f7ff;padding:10px 14px;border-radius:10px}
+.tags li,dl div {background:#f2f7ff;padding:10px 14px;border-radius:8px}
 .tags li {font-size:14px;font-weight:600}
 .checklist li {display:flex;gap:10px;line-height:1.55;color:#304b6c}
 .checklist li::before {content:'✓';color:var(--blue);font-weight:800}

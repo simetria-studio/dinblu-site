@@ -54,7 +54,7 @@
       <!-- CTA -->
       <div class="text-center mt-16">
         <NuxtLink to="/contato"
-          class="inline-flex items-center px-8 py-4 bg-dinblu text-white rounded-full
+          class="inline-flex items-center px-8 py-4 bg-dinblu text-white rounded-md
           font-semibold hover:bg-dinblu-700 transition-all duration-300 group">
           <span>Comece agora</span>
           <svg class="w-5 h-5 ml-2 transform group-hover:translate-x-1 transition-transform" 

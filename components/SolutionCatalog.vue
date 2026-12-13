@@ -60,7 +60,7 @@ function move(direction) {
 h1,h2 {font-size:clamp(29px,2.8vw,40px);line-height:1.2;letter-spacing:-.045em;font-weight:750}
 .controls {gap:10px}
 .controls a,.more {font-weight:700;color:var(--blue);margin-right:16px;font-size:15px}
-button {width:42px;height:42px;border-radius:50%;justify-content:center;border:1px solid #d6deeb;cursor:pointer}
+button {width:42px;height:42px;border-radius:8px;justify-content:center;border:1px solid #d6deeb;cursor:pointer}
 button:hover {background:var(--blue);border-color:var(--blue);color:white}
 .products {--count:4;--gap:20px;--width:calc((100% + var(--gap)) / var(--count) - var(--gap));display:grid;grid-template-columns:repeat(var(--count),var(--width));gap:var(--gap)}
 .slider {grid-auto-flow:column;grid-auto-columns:var(--width);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
@@ -68,7 +68,7 @@ button:hover {background:var(--blue);border-color:var(--blue);color:white}
 .product {scroll-snap-align:start;border:1px solid #dce4ef;border-radius:18px;padding:25px;transition:border-color .2s}
 .product:hover {border-color:var(--accent)}
 i {justify-content:center;color:var(--accent);width:52px;height:52px;border-radius:14px;background:color-mix(in srgb,var(--accent) 10%,white)}
-.icons span {margin-left:12px;border-radius:18px;color:#00855e;background:#ddf9ee;font-size:12px;font-weight:750;padding:3px 10px}
+.icons span {margin-left:12px;border-radius:5px;color:#00855e;background:#ddf9ee;font-size:12px;font-weight:750;padding:3px 10px}
 .arrow {margin-left:auto;color:#73839b}
 .product:hover .arrow {color:var(--accent)}
 h3 {font-weight:750;font-size:22px;letter-spacing:-.035em;margin:20px 0 6px}

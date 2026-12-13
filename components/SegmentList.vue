@@ -23,7 +23,7 @@ const rows = computed(() => {
 #segmentos {margin-top:24px;display:grid;gap:12px}
 ul {display:flex;flex-wrap:wrap;gap:12px;list-style:none;margin:0;padding:0}
 ul[aria-hidden=true] {display:none}
-li {display:flex;align-items:center;justify-content:center;gap:12px;padding:14px 22px;border:1px solid #dce7f6;border-radius:14px;background:#f6f9ff;font-weight:600;font-size:15px}
+li {display:flex;align-items:center;justify-content:center;gap:12px;padding:14px 22px;border:1px solid #dce7f6;border-radius:8px;background:#f6f9ff;font-weight:600;font-size:15px}
 li::before {content:'';width:7px;height:7px;flex:none;border-radius:50%;background:var(--tone)}
 @media(prefers-reduced-motion:no-preference){
   .moving {overflow:hidden;mask-image:linear-gradient(to right,transparent,black 5%,black 95%,transparent)}

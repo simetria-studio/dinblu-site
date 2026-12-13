@@ -47,7 +47,7 @@ section {display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center;pa
 h1,h2 {font-family:Georgia,serif;font-size:clamp(46px,5vw,78px);line-height:1.04;letter-spacing:-.045em}
 h2 {font-size:38px;margin:18px 0}
 p {font-size:18px;line-height:1.65;margin:22px 0}
-a {display:inline-block;background:#154c43;color:white;padding:14px 22px;border-radius:28px}
+a {display:inline-block;background:#154c43;color:white;padding:14px 22px;border-radius:8px}
 button {display:flex;justify-content:space-between;width:100%;padding:16px 0;border-bottom:1px solid #ccdad0;cursor:pointer}
 button[aria-pressed=true] {font-weight:800}
 article {padding:12%;border-radius:24px;background:#154c43;color:white}

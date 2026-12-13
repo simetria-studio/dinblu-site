@@ -33,7 +33,7 @@ section {display:grid;grid-template-columns:1.2fr 1fr;gap:6%;align-items:center}
 b {letter-spacing:.16em}
 h1,h2 {font: bold clamp(65px,7vw,108px)/.96 Georgia,serif;letter-spacing:-.055em;margin:24px 0}
 p {font-size:19px;max-width:42ch;line-height:1.65}
-.order {display:inline-block;background:#ad341b;color:white;border-radius:40px;padding:16px 24px;font-weight:700;margin-top:28px}
+.order {display:inline-block;background:#ad341b;color:white;border-radius:8px;padding:16px 24px;font-weight:700;margin-top:28px}
 h2 {font-size:42px;margin-top:64px}
 .list {display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
 .list a {display:flex;justify-content:space-between;background:#ffe5b8;padding:22px;border-radius:16px;font-weight:700}

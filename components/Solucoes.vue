@@ -31,7 +31,7 @@
                     class="w-full h-full object-cover" />
                   <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
                   <!-- Badge -->
-                  <div class="absolute top-4 right-4 px-3 py-1 bg-white/90 rounded-full 
+                  <div class="absolute top-4 right-4 px-3 py-1 bg-white/90 rounded-md
                     text-sm font-medium text-dinblu backdrop-blur-sm">
                     Novo
                   </div>
@@ -49,7 +49,7 @@
                   <!-- Features -->
                   <div class="flex flex-wrap gap-2 mb-8">
                     <span v-for="(feature, index) in solution.features" :key="index"
-                      class="px-4 py-2 bg-dinblu/5 rounded-full text-sm font-medium text-dinblu">
+                      class="px-4 py-2 bg-dinblu/5 rounded-md text-sm font-medium text-dinblu">
                       {{ feature }}
                     </span>
                   </div>

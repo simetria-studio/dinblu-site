@@ -42,8 +42,8 @@ import { ArrowRight, ArrowUpRight, Check, MessageCircle, TrendingUp } from '@luc
 .intro {position:relative;overflow:hidden;background:#f5f9ff}
 .copy {position:relative;z-index:1;padding:clamp(74px,6.7vw,112px) 0;width:50%}
 .announcement,.announcement strong,.actions,.order,.order i,.sales div,.sales span {display:flex;align-items:center}
-.announcement {width:fit-content;gap:9px;border:1px solid #cee1ff;color:#154da1;background:#e9f2ff;padding:5px 12px 5px 5px;border-radius:30px;font-size:14px;font-weight:650}
-.announcement strong {border-radius:20px;background:var(--blue);color:white;padding:3px 11px;font-size:12px}
+.announcement {width:fit-content;gap:9px;border:1px solid #cee1ff;color:#154da1;background:#e9f2ff;padding:5px 12px 5px 5px;border-radius:8px;font-size:14px;font-weight:650}
+.announcement strong {border-radius:5px;background:var(--blue);color:white;padding:3px 11px;font-size:12px}
 h1 {font-size:clamp(52px,5.55vw,80px);font-weight:800;line-height:1.08;letter-spacing:-.061em;margin:24px 0}
 h1 span {color:var(--blue)}
 .copy p {font-size:clamp(17px,1.4vw,20px);line-height:1.62;max-width:490px;color:#465870;text-wrap:pretty}
@@ -56,7 +56,7 @@ h1 span {color:var(--blue)}
 .sales,.order {position:absolute;background:#fffffff5;backdrop-filter:blur(10px);border-radius:1.15em;padding:1.2em 1.35em;box-shadow:0 14px 50px #122f6226;border:1px solid white;font-weight:700}
 .sales {left:17%;top:32%;width:16em}
 .sales div {justify-content:space-between;color:#52647b;font-size:.9em}
-.sales span {color:#03855d;background:#def9ec;padding:.2em .5em;border-radius:20px;gap:4px}
+.sales span {color:#03855d;background:#def9ec;padding:.2em .5em;border-radius:5px;gap:4px}
 .sales b {display:block;font-size:1.57em;letter-spacing:-.04em;margin:.2em 0 .35em}
 .order {right:9%;bottom:12%;gap:.9em}
 .order i {background:#10b880;border-radius:50%;width:2.3em;height:2.3em;color:white;justify-content:center;box-shadow:0 0 0 5px #defbef}

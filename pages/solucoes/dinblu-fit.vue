@@ -102,7 +102,7 @@ const profile = computed(() => profiles[active.value])
 .scene {position:relative}
 .scene img,.journey img {width:100%;object-fit:cover;border-radius:24px}
 .scene img {aspect-ratio:1.28;object-position:47% center}
-.badge {position:absolute;bottom:7%;left:-5%;display:flex;align-items:center;gap:13px;padding:16px 20px;border-radius:16px;background:#fffffff5;box-shadow:0 12px 40px #27150b26;font-weight:750}
+.badge {position:absolute;bottom:7%;left:-5%;display:flex;align-items:center;gap:13px;padding:16px 20px;border-radius:8px;background:#fffffff5;box-shadow:0 12px 40px #27150b26;font-weight:750}
 .badge svg {color:#e65b00}
 .badge small {display:block;font-weight:500;color:#485975;font-size:12px}
 .profiles {display:flex;gap:12px;margin:28px 0 16px}
