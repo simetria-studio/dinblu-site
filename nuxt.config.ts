@@ -2,6 +2,10 @@
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineNuxtConfig({
+  // Evita que o build sobrescreva os arquivos do servidor de desenvolvimento.
+  $production: {
+    buildDir: '.cache/nuxt-build',
+  },
   devtools: { enabled: true },
   css: ['~/assets/css/main.css'],
 
