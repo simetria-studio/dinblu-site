@@ -1,7 +1,4 @@
 <script setup>
-import '@fontsource-variable/dm-sans'
-import '@fontsource-variable/manrope'
-
 definePageMeta({ layout: false })
 
 useSeoMeta({
@@ -106,6 +103,18 @@ useSeoMeta({
 </template>
 
 <style scoped>
+@font-face {
+  font-family: 'DM Sans Variable';
+  src: url('/fonts/atelier-diamante/dm-sans.woff2') format('woff2');
+  font-weight: 100 1000;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Manrope Variable';
+  src: url('/fonts/atelier-diamante/manrope.woff2') format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+}
 main {
   min-height: 100vh;
   color-scheme: light;
